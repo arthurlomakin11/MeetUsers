@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="MeetUsersDataSet6" targetNamespace="http://tempuri.org/MeetUsersDataSet6.xsd" xmlns:mstns="http://tempuri.org/MeetUsersDataSet6.xsd" xmlns="http://tempuri.org/MeetUsersDataSet6.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="MeetUsersConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="MeetUsersConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.MeetUsers.Properties.Settings.GlobalReference.Default.MeetUsersConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="VisitsTableAdapter" GeneratorDataComponentClassName="VisitsTableAdapter" Name="Visits" UserDataComponentName="VisitsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="MeetUsersConnectionString (Settings)" DbObjectName="MeetUsers.dbo.Visits" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT fio, datetime_start, datetime_end, shop FROM dbo.Visits</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="fio" DataSetColumn="fio" />
+              <Mapping SourceColumn="datetime_start" DataSetColumn="datetime_start" />
+              <Mapping SourceColumn="datetime_end" DataSetColumn="datetime_end" />
+              <Mapping SourceColumn="shop" DataSetColumn="shop" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="MeetUsersDataSet6" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="MeetUsersDataSet6" msprop:Generator_UserDSName="MeetUsersDataSet6">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Visits" msprop:Generator_TableClassName="VisitsDataTable" msprop:Generator_TableVarName="tableVisits" msprop:Generator_TablePropName="Visits" msprop:Generator_RowDeletingName="VisitsRowDeleting" msprop:Generator_RowChangingName="VisitsRowChanging" msprop:Generator_RowEvHandlerName="VisitsRowChangeEventHandler" msprop:Generator_RowDeletedName="VisitsRowDeleted" msprop:Generator_UserTableName="Visits" msprop:Generator_RowChangedName="VisitsRowChanged" msprop:Generator_RowEvArgName="VisitsRowChangeEvent" msprop:Generator_RowClassName="VisitsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="fio" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnfio" msprop:Generator_ColumnPropNameInRow="fio" msprop:Generator_ColumnPropNameInTable="fioColumn" msprop:Generator_UserColumnName="fio" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="62" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="datetime_start" msprop:Generator_ColumnVarNameInTable="columndatetime_start" msprop:Generator_ColumnPropNameInRow="datetime_start" msprop:Generator_ColumnPropNameInTable="datetime_startColumn" msprop:Generator_UserColumnName="datetime_start" type="xs:dateTime" />
+              <xs:element name="datetime_end" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columndatetime_end" msprop:Generator_ColumnPropNameInRow="datetime_end" msprop:Generator_ColumnPropNameInTable="datetime_endColumn" msprop:Generator_UserColumnName="datetime_end" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="shop" msprop:Generator_ColumnVarNameInTable="columnshop" msprop:Generator_ColumnPropNameInRow="shop" msprop:Generator_ColumnPropNameInTable="shopColumn" msprop:Generator_UserColumnName="shop">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

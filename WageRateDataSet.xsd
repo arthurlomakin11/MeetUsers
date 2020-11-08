@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="WageRateDataSet" targetNamespace="http://tempuri.org/WageRateDataSet.xsd" xmlns:mstns="http://tempuri.org/WageRateDataSet.xsd" xmlns="http://tempuri.org/WageRateDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="MeetUsersConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="MeetUsersConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.MeetUsers.Properties.Settings.GlobalReference.Default.MeetUsersConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="WageRateTableAdapter" GeneratorDataComponentClassName="WageRateTableAdapter" Name="WageRate" UserDataComponentName="WageRateTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="MeetUsersConnectionString (Settings)" DbObjectName="MeetUsers.dbo.WageRate" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT        id, fio, duties, datetime_start, datetime_end, shop, rate
+FROM            WageRate
+WHERE        (datetime_end IS NOT NULL)</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="id" DataSetColumn="id" />
+              <Mapping SourceColumn="fio" DataSetColumn="fio" />
+              <Mapping SourceColumn="duties" DataSetColumn="duties" />
+              <Mapping SourceColumn="datetime_start" DataSetColumn="datetime_start" />
+              <Mapping SourceColumn="datetime_end" DataSetColumn="datetime_end" />
+              <Mapping SourceColumn="shop" DataSetColumn="shop" />
+              <Mapping SourceColumn="rate" DataSetColumn="rate" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="WageRateDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="WageRateDataSet" msprop:Generator_UserDSName="WageRateDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="WageRate" msprop:Generator_TableClassName="WageRateDataTable" msprop:Generator_TableVarName="tableWageRate" msprop:Generator_RowChangedName="WageRateRowChanged" msprop:Generator_TablePropName="WageRate" msprop:Generator_RowDeletingName="WageRateRowDeleting" msprop:Generator_RowChangingName="WageRateRowChanging" msprop:Generator_RowEvHandlerName="WageRateRowChangeEventHandler" msprop:Generator_RowDeletedName="WageRateRowDeleted" msprop:Generator_RowClassName="WageRateRow" msprop:Generator_UserTableName="WageRate" msprop:Generator_RowEvArgName="WageRateRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="id" msprop:Generator_ColumnVarNameInTable="columnid" msprop:Generator_ColumnPropNameInRow="id" msprop:Generator_ColumnPropNameInTable="idColumn" msprop:Generator_UserColumnName="id" type="xs:int" />
+              <xs:element name="fio" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnfio" msprop:Generator_ColumnPropNameInRow="fio" msprop:Generator_ColumnPropNameInTable="fioColumn" msprop:Generator_UserColumnName="fio" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="62" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="duties" msprop:Generator_ColumnVarNameInTable="columnduties" msprop:Generator_ColumnPropNameInRow="duties" msprop:Generator_ColumnPropNameInTable="dutiesColumn" msprop:Generator_UserColumnName="duties" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="datetime_start" msprop:Generator_ColumnVarNameInTable="columndatetime_start" msprop:Generator_ColumnPropNameInRow="datetime_start" msprop:Generator_ColumnPropNameInTable="datetime_startColumn" msprop:Generator_UserColumnName="datetime_start" type="xs:dateTime" />
+              <xs:element name="datetime_end" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columndatetime_end" msprop:Generator_ColumnPropNameInRow="datetime_end" msprop:Generator_ColumnPropNameInTable="datetime_endColumn" msprop:Generator_UserColumnName="datetime_end" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="shop" msprop:Generator_ColumnVarNameInTable="columnshop" msprop:Generator_ColumnPropNameInRow="shop" msprop:Generator_ColumnPropNameInTable="shopColumn" msprop:Generator_UserColumnName="shop">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="rate" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnrate" msprop:Generator_ColumnPropNameInRow="rate" msprop:Generator_ColumnPropNameInTable="rateColumn" msprop:Generator_UserColumnName="rate" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:WageRate" />
+      <xs:field xpath="mstns:id" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>
